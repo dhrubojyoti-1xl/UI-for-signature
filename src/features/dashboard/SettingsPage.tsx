@@ -313,7 +313,7 @@ export default function SettingsPage() {
         <Card>
           <CardHeader>
             <CardTitle>Appearance</CardTitle>
-            <CardDescription>Choose how SignaturePro looks on this device.</CardDescription>
+            <CardDescription>Choose how SigChanger looks on this device.</CardDescription>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">

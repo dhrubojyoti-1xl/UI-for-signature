@@ -319,7 +319,7 @@ export default function AnalyticsPage() {
             <div className="flex flex-col items-center justify-center py-10 text-center">
               <ActivityIcon className="mb-3 h-8 w-8 text-[var(--text-tertiary)]" />
               <p className="text-sm font-medium text-[var(--text-primary)]">No records found.</p>
-              <p className="text-xs text-[var(--text-tertiary)]">Activity will appear here as your team uses SignaturePro.</p>
+              <p className="text-xs text-[var(--text-tertiary)]">Activity will appear here as your team uses SigChanger.</p>
             </div>
           ) : (
             <ul className="divide-y divide-[var(--border-primary)]">

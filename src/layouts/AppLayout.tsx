@@ -158,7 +158,7 @@ export default function AppLayout() {
                 <Mail className="h-4 w-4 text-white" />
               </div>
               <span className="text-[15px] font-semibold text-[var(--sidebar-text-active)]">
-                SignaturePro
+                SigChanger
               </span>
             </div>
           )}

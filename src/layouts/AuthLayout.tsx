@@ -31,7 +31,7 @@ export default function AuthLayout() {
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/15 backdrop-blur-sm">
               <Mail className="h-5 w-5" />
             </div>
-            <span className="text-xl font-semibold tracking-tight">SignaturePro</span>
+            <span className="text-xl font-semibold tracking-tight">SigChanger</span>
           </div>
 
           <div className="max-w-lg space-y-8">
@@ -72,7 +72,7 @@ export default function AuthLayout() {
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--color-brand-600)]">
               <Mail className="h-5 w-5 text-white" />
             </div>
-            <span className="text-xl font-semibold text-[var(--text-primary)]">SignaturePro</span>
+            <span className="text-xl font-semibold text-[var(--text-primary)]">SigChanger</span>
           </div>
           <Outlet />
         </div>
