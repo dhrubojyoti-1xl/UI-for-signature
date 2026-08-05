@@ -52,6 +52,7 @@ export interface AuthState {
   company: Company | null;
   isAuthenticated: boolean;
   isLoading: boolean;
+  sessionChecked: boolean;
   error: ApiError | null;
 }
 
@@ -60,6 +61,7 @@ const initialState: AuthState = {
   company: null,
   isAuthenticated: false,
   isLoading: false,
+  sessionChecked: false,
   error: null,
 };
 
@@ -222,11 +224,13 @@ const authSlice = createSlice({
         state.user = action.payload.user;
         state.company = action.payload.company ?? state.company;
         state.isAuthenticated = true;
+        state.sessionChecked = true;
       })
       .addCase(loadSession.rejected, (state) => {
         state.user = null;
         state.company = null;
         state.isAuthenticated = false;
+        state.sessionChecked = true;
       })
       .addCase(updateProfile.fulfilled, (state, action) => {
         state.user = action.payload;

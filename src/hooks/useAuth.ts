@@ -9,15 +9,15 @@ import {
 
 export function useAuth() {
   const dispatch = useAppDispatch();
-  const { user, company, isAuthenticated, isLoading, error } = useAppSelector(
+  const { user, company, isAuthenticated, isLoading, sessionChecked, error } = useAppSelector(
     (state) => state.auth
   );
 
   useEffect(() => {
-    if (!isAuthenticated && !isLoading) {
+    if (!sessionChecked) {
       dispatch(loadSession());
     }
-  }, []);
+  }, [sessionChecked]);
 
   const login = useCallback(
     (email: string, password: string) => dispatch(loginUser({ email, password })),
@@ -54,6 +54,7 @@ export function useAuth() {
     company,
     isAuthenticated,
     isLoading,
+    sessionChecked,
     error,
     login,
     register,
